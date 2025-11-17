@@ -6,6 +6,8 @@ import Gallery from "./Components/Gallery/Gallery";
 import Header from "./Components/Header/Header";
 import Home from "./Components/Home/Home";
 import Vgallery from "./Components/Vgallery/Vgallery";
+import CommonHeading from "./Components/CommonHeading/CommonHeading";
+
 
 
 
@@ -22,6 +24,8 @@ function App() {
      <Route path="gallery" element={<Gallery/>}/>
      <Route path="vgallery" element={<Vgallery/>}/>
      <Route path="contact" element={<Contact/>}/>
+     <Route path="contact" element={<CommonHeading/>}/>
+     
       </Routes>
       
      <Footer/>

@@ -1,8 +1,10 @@
 import React from 'react'
+import CommonHeading from '../CommonHeading/CommonHeading'
 
 const Contact = () => {
   return (
     <div>
+      <CommonHeading name="ACC Contact"/>
       <div className='flex p-5 '>
           <div>
              <img src="https://media.istockphoto.com/id/1302359178/photo/contact-us-concept-various-contact-us-symbols-written-white-price-tags-hanging-from-blue.webp?a=1&b=1&s=612x612&w=0&k=20&c=w3l4M8biubFj2RojR3_h2N0u6Xsakj2QQiWvmPu0IEQ=" alt="img" />

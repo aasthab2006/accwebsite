@@ -1,3 +1,4 @@
+import CommonHeading from '../CommonHeading/CommonHeading';
 import './Home.css'
 const Home = () => {
   return (
@@ -10,6 +11,7 @@ const Home = () => {
       {/* hero section end */}
 
       {/* card section start */}
+      <CommonHeading name="ACC Fullstack Techonologies" />
       <div className='cardSec flex'>
 
         {/* card 1 start */}
